@@ -1,3 +1,4 @@
+
 \# Enterprise RAG Assistant
 
 
@@ -250,3 +251,6 @@ Bhawna Gurjar
 
 M.Sc. Computer Science – Artificial Intelligence \& Machine Learning
 
+# enterprise-rag-assistant
+AI-powered document Q&A using RAG, FAISS, Transformers and Streamlit
+ 8979d1e3fc893b0565c0ac3c5819344b911a427c
